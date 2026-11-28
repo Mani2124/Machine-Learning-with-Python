@@ -31,6 +31,3 @@ These projects explore practical machine learning techniques, including data pre
 
 Manikandan Somu
 
-M.Sc. Geodetic Engineering, University of Bonn
-
-[Portfolio](https://mani2124.github.io/portfolio)
